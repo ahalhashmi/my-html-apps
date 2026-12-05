@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:46:05.863Z",
+  "generated_at": "2026-12-05T20:52:06.711Z",
   "source": {
     "name": "UAE Pro League",
     "url": "https://www.uaepl.ae/en/fixtures"
@@ -26102,18 +26102,23 @@
           "away_team_id": "kalba",
           "home_team_name_en": "Hatta",
           "away_team_name_en": "Kalba",
-          "home_score": "0",
-          "away_score": "0",
-          "home_scorers": [],
-          "away_scorers": [],
-          "highlights_url": "https://dubai.platinumlist.net/ar/event-tickets/110260/hatta-fc-vs-kalba-fc?_gl=1*yqjace*_gcl_aw*R0NMLjE3OTU3ODUzOTEuRUFJYUlRb2JDaE1JNGVMYjhKMm9tQU1Wc0lPREJ4MkZTQTIwRUFBWUFTQUFFZ0p2OFBEX0J3RQ..*_gcl_au*NTU4NTUwMzkzLjE3ODgxNzEwNTU.*_ga*MTMwNDQzNTg3NS4xNzg4MTcxMDU2*_ga_MJ1Y407XEH*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU2NTQkajMxJGwwJGgxMzIwODAxNzY4JGRQenIxdk5PVFktTTVzQXhSQzVQNFNOelBuVm8yc1dzai1B*_ga_ELQY469HQT*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU2MzIkajYwJGwwJGgwJGRrS0wxUV92NlpjRE4xSkV1MzNCLXJOcmdJN3FRbVZOWUF3",
-          "finished": "FALSE",
-          "time_elapsed": "notstarted",
+          "home_score": "2",
+          "away_score": "1",
+          "home_scorers": [
+            "D. Simon 34'",
+            "Hamdan Humaid 90+4'"
+          ],
+          "away_scorers": [
+            "B. Tetteh 65' (p)"
+          ],
+          "highlights_url": "",
+          "finished": "TRUE",
+          "time_elapsed": "finished",
           "type": "group",
           "group": "",
           "group_key": "uae-pro-league",
           "gameweek": "10",
-          "score_missing": true
+          "score_missing": false
         },
         {
           "id": "22e17f94-7604-11f1-b32b-0289588efdb9",
@@ -26125,17 +26130,19 @@
           "home_team_name_en": "Al Dhafra",
           "away_team_name_en": "Bani Yas",
           "home_score": "0",
-          "away_score": "0",
+          "away_score": "1",
           "home_scorers": [],
-          "away_scorers": [],
-          "highlights_url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/110263/al-dhafra-fc-vs-baniyas-fc?_gl=1*xy79vr*_gcl_aw*R0NMLjE3OTU3ODUzOTEuRUFJYUlRb2JDaE1JNGVMYjhKMm9tQU1Wc0lPREJ4MkZTQTIwRUFBWUFTQUFFZ0p2OFBEX0J3RQ..*_gcl_au*NTU4NTUwMzkzLjE3ODgxNzEwNTU.*_ga*MTMwNDQzNTg3NS4xNzg4MTcxMDU2*_ga_MJ1Y407XEH*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU1OTkkajIyJGwwJGgxMzIwODAxNzY4JGRQenIxdk5PVFktTTVzQXhSQzVQNFNOelBuVm8yc1dzai1B*_ga_ELQY469HQT*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU1NzAkajYwJGwwJGgwJGRrS0wxUV92NlpjRE4xSkV1MzNCLXJOcmdJN3FRbVZOWUF3",
-          "finished": "FALSE",
-          "time_elapsed": "notstarted",
+          "away_scorers": [
+            "J. Awoute 90+1'"
+          ],
+          "highlights_url": "",
+          "finished": "TRUE",
+          "time_elapsed": "finished",
           "type": "group",
           "group": "",
           "group_key": "uae-pro-league",
           "gameweek": "10",
-          "score_missing": true
+          "score_missing": false
         },
         {
           "id": "22e17f9c-7604-11f1-b32b-0289588efdb9",
@@ -26146,18 +26153,24 @@
           "away_team_id": "khorfakkan",
           "home_team_name_en": "Sharjah",
           "away_team_name_en": "Khorfakkan",
-          "home_score": "0",
-          "away_score": "0",
-          "home_scorers": [],
-          "away_scorers": [],
-          "highlights_url": "https://sharjah.platinumlist.net/ar/event-tickets/110262/sharjah-fc-vs-khorfakkan-fc?_gl=1*g60gil*_gcl_aw*R0NMLjE3OTU3ODUzOTEuRUFJYUlRb2JDaE1JNGVMYjhKMm9tQU1Wc0lPREJ4MkZTQTIwRUFBWUFTQUFFZ0p2OFBEX0J3RQ..*_gcl_au*NTU4NTUwMzkzLjE3ODgxNzEwNTU.*_ga*MTMwNDQzNTg3NS4xNzg4MTcxMDU2*_ga_MJ1Y407XEH*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU3MzkkajYkbDAkaDEzMjA4MDE3NjgkZFB6cjF2Tk9UWS1NNXNBeFJDNVA0U056UG5WbzJzV3NqLUE.*_ga_ELQY469HQT*czE3OTU3ODUzOTAkbzIkZzEkdDE3OTU3ODU3MTIkajYwJGwwJGgwJGRrS0wxUV92NlpjRE4xSkV1MzNCLXJOcmdJN3FRbVZOWUF3",
-          "finished": "FALSE",
-          "time_elapsed": "notstarted",
+          "home_score": "2",
+          "away_score": "2",
+          "home_scorers": [
+            "Harib Abdalla 25'",
+            "K. Laba 43'"
+          ],
+          "away_scorers": [
+            "R. Sarki 84'",
+            "A. Nakach 90+5'"
+          ],
+          "highlights_url": "",
+          "finished": "TRUE",
+          "time_elapsed": "finished",
           "type": "group",
           "group": "",
           "group_key": "uae-pro-league",
           "gameweek": "10",
-          "score_missing": true
+          "score_missing": false
         },
         {
           "id": "22e17f9e-7604-11f1-b32b-0289588efdb9",
@@ -27272,8 +27285,21 @@
               "total": 26
             },
             {
-              "team_id": "shabab-alahli",
+              "team_id": "sharjah",
               "position": 3,
+              "mp": 9,
+              "w": 6,
+              "d": 1,
+              "l": 2,
+              "ga": 10,
+              "gf": 20,
+              "gd": 10,
+              "pts": 19,
+              "total": 26
+            },
+            {
+              "team_id": "shabab-alahli",
+              "position": 4,
               "mp": 9,
               "w": 6,
               "d": 1,
@@ -27282,19 +27308,6 @@
               "gf": 16,
               "gd": 8,
               "pts": 19,
-              "total": 26
-            },
-            {
-              "team_id": "sharjah",
-              "position": 4,
-              "mp": 8,
-              "w": 6,
-              "d": 0,
-              "l": 2,
-              "ga": 8,
-              "gf": 18,
-              "gd": 10,
-              "pts": 18,
               "total": 26
             },
             {
@@ -27350,8 +27363,21 @@
               "total": 26
             },
             {
-              "team_id": "united",
+              "team_id": "khorfakkan",
               "position": 9,
+              "mp": 9,
+              "w": 2,
+              "d": 3,
+              "l": 4,
+              "ga": 19,
+              "gf": 12,
+              "gd": -7,
+              "pts": 9,
+              "total": 26
+            },
+            {
+              "team_id": "united",
+              "position": 10,
               "mp": 9,
               "w": 2,
               "d": 3,
@@ -27363,68 +27389,55 @@
               "total": 26
             },
             {
-              "team_id": "khorfakkan",
-              "position": 10,
-              "mp": 8,
+              "team_id": "bani-yas",
+              "position": 11,
+              "mp": 9,
               "w": 2,
               "d": 2,
-              "l": 4,
-              "ga": 17,
-              "gf": 10,
-              "gd": -7,
+              "l": 5,
+              "ga": 14,
+              "gf": 9,
+              "gd": -5,
               "pts": 8,
               "total": 26
             },
             {
               "team_id": "kalba",
-              "position": 11,
-              "mp": 8,
+              "position": 12,
+              "mp": 9,
               "w": 2,
               "d": 2,
-              "l": 4,
-              "ga": 19,
-              "gf": 11,
-              "gd": -8,
+              "l": 5,
+              "ga": 21,
+              "gf": 12,
+              "gd": -9,
               "pts": 8,
               "total": 26
             },
             {
               "team_id": "al-dhafra",
-              "position": 12,
-              "mp": 9,
+              "position": 13,
+              "mp": 10,
               "w": 2,
               "d": 0,
-              "l": 7,
-              "ga": 19,
+              "l": 8,
+              "ga": 20,
               "gf": 12,
-              "gd": -7,
+              "gd": -8,
               "pts": 6,
-              "total": 26
-            },
-            {
-              "team_id": "bani-yas",
-              "position": 13,
-              "mp": 8,
-              "w": 1,
-              "d": 2,
-              "l": 5,
-              "ga": 14,
-              "gf": 8,
-              "gd": -6,
-              "pts": 5,
               "total": 26
             },
             {
               "team_id": "hatta",
               "position": 14,
-              "mp": 8,
-              "w": 1,
+              "mp": 9,
+              "w": 2,
               "d": 0,
               "l": 7,
-              "ga": 17,
-              "gf": 7,
-              "gd": -10,
-              "pts": 3,
+              "ga": 18,
+              "gf": 9,
+              "gd": -9,
+              "pts": 6,
               "total": 26
             }
           ]
@@ -27581,285 +27594,285 @@
         },
         {
           "rank": 9,
+          "name": "Benjamin Tetteh",
+          "goals": 4,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
+        },
+        {
+          "rank": 10,
           "name": "Facundo Daniel",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "El Houssien Rahmi",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Chris Bedia",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Dominique Mendy",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Ali Saleh",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Renato Junior",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Saeid Ezatolahi",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Guilherme Da Silva",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Laba Kodjo",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Igor Coronado",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Julimar Silva",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Adeel Wgdan Alchadli",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 21,
+          "rank": 22,
+          "name": "Harib Abdalla Suhail",
+          "goals": 3,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
+        },
+        {
+          "rank": 23,
           "name": "Waleed Azaro",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "name": "Malcom Olivieira",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 23,
-          "name": "Benjamin Tetteh",
-          "goals": 3,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
-        },
-        {
-          "rank": 24,
+          "rank": 25,
           "name": "Ramon Mierez",
           "goals": 3,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Mohammad Rasoul",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Baba Bello Ilou",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Christian Benteke",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Bruno De Oliveira",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Abdulkarim Trawri",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Daraman Komari",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Ahmad Noorollah",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Kevin Andres Agudelo",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Sory Kaba",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Abdoulaye Toure",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Ajdin Hrustic",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Junior Flemmings",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Tarik Tissoudali",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
-          "rank": 38,
+          "rank": 39,
+          "name": "Haliru Sarki",
+          "goals": 2,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
+        },
+        {
+          "rank": 40,
           "name": "M. Ben Alarbi",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png"
         },
         {
-          "rank": 39,
+          "rank": 41,
           "name": "Sardar Khalil Azmoum",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 40,
+          "rank": 42,
           "name": "Aniss Karimi",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 41,
-          "name": "Harib Abdalla Suhail",
-          "goals": 2,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
-        },
-        {
-          "rank": 42,
+          "rank": 43,
           "name": "Shavy Babicka",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "Lourency Do",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Agner Souza",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Soufian Rahimi",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Lithierry Silva",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Saad El Hadani",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Alemhdi Maouhoub",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Karim El Berkaoui",
           "goals": 2,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 50,
+          "rank": 51,
           "name": "Igor Eduardo",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "Simon Banza",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 52,
+          "rank": 53,
           "name": "Ala Zhir",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 53,
+          "rank": 54,
           "name": "Mansour Saleh",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 54,
+          "rank": 55,
           "name": "Georgios Giakomakis",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
-        },
-        {
-          "rank": 55,
-          "name": "Oumar Traore",
-          "goals": 1,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
           "rank": 56,
@@ -27875,264 +27888,282 @@
         },
         {
           "rank": 58,
+          "name": "Oumar Traore",
+          "goals": 1,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
+        },
+        {
+          "rank": 59,
           "name": "Ali Almemari",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 59,
+          "rank": 60,
           "name": "Brahima Diarra",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png"
         },
         {
-          "rank": 60,
+          "rank": 61,
           "name": "Guilherme Sucigan",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 61,
+          "rank": 62,
           "name": "Saman Ghoddos",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 62,
+          "rank": 63,
           "name": "Mehdi Ghayedi",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png"
         },
         {
-          "rank": 63,
+          "rank": 64,
+          "name": "Jacob Awoute",
+          "goals": 1,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png"
+        },
+        {
+          "rank": 65,
           "name": "Rocky Marciano",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png"
         },
         {
-          "rank": 64,
+          "rank": 66,
           "name": "Abdulla Alkarbi",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 65,
+          "rank": 67,
           "name": "Rostand Djooh",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 66,
+          "rank": 68,
           "name": "Antonio Fialho",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 67,
+          "rank": 69,
           "name": "Mohamed Awad",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png"
         },
         {
-          "rank": 68,
+          "rank": 70,
           "name": "Nemanja Jovic",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 69,
+          "rank": 71,
           "name": "Saviour Godwin",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png"
         },
         {
-          "rank": 70,
+          "rank": 72,
           "name": "antonio junior",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 71,
+          "rank": 73,
           "name": "Carlos Filho",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png"
         },
         {
-          "rank": 72,
+          "rank": 74,
           "name": "Siaka Sidibe",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
         },
         {
-          "rank": 73,
-          "name": "Pedro Pavlov",
-          "goals": 1,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
-        },
-        {
-          "rank": 74,
-          "name": "Aylton Filipe",
-          "goals": 1,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
-        },
-        {
           "rank": 75,
-          "name": "Ahmed Abdalla Mohamad",
+          "name": "Akram Nakach",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
           "rank": 76,
-          "name": "Pedro Malheiro",
+          "name": "Pedro Pavlov",
           "goals": 1,
-          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
           "rank": 77,
-          "name": "Haliru Sarki",
+          "name": "Aylton Filipe",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
         },
         {
           "rank": 78,
+          "name": "Ahmed Abdalla Mohamad",
+          "goals": 1,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png"
+        },
+        {
+          "rank": 79,
+          "name": "Pedro Malheiro",
+          "goals": 1,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
+        },
+        {
+          "rank": 80,
           "name": "Igor Gomes Silva",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 79,
+          "rank": 81,
           "name": "Ayman Rchoq",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png"
         },
         {
-          "rank": 80,
+          "rank": 82,
           "name": "Rikelme Hernandes Rocha",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 81,
+          "rank": 83,
           "name": "Valintin Lazro",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 82,
+          "rank": 84,
+          "name": "Hamdan Humaid Hasan",
+          "goals": 1,
+          "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png"
+        },
+        {
+          "rank": 85,
           "name": "Kauan Santos Silva",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 83,
+          "rank": 86,
           "name": "Bruno Leonardo",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png"
         },
         {
-          "rank": 84,
+          "rank": 87,
           "name": "Alhassan Koroma",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png"
         },
         {
-          "rank": 85,
+          "rank": 88,
           "name": "Luan Pereira",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 86,
+          "rank": 89,
           "name": "Mustapha Name",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 87,
+          "rank": 90,
           "name": "Ousmane Camara",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 88,
+          "rank": 91,
           "name": "KOUAME AUTONNE",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png"
         },
         {
-          "rank": 89,
+          "rank": 92,
           "name": "Cheickna Doumbia",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png"
         },
         {
-          "rank": 90,
+          "rank": 93,
           "name": "Ismail Moumene",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 91,
+          "rank": 94,
           "name": "Alejandro Romero",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 92,
+          "rank": 95,
           "name": "Rami Rabieea",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 93,
+          "rank": 96,
           "name": "Seifeddine Jaziri",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png"
         },
         {
-          "rank": 94,
+          "rank": 97,
           "name": "Arielson Sampaio Galvao",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png"
         },
         {
-          "rank": 95,
+          "rank": 98,
           "name": "Jahnoah Guevara Markelo",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png"
         },
         {
-          "rank": 96,
+          "rank": 99,
           "name": "Marcos André",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png"
         },
         {
-          "rank": 97,
+          "rank": 100,
           "name": "Victor Souza",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png"
         },
         {
-          "rank": 98,
+          "rank": 101,
           "name": "Kristjan Asllani",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 99,
+          "rank": 102,
           "name": "Anderson Souza",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         },
         {
-          "rank": 100,
+          "rank": 103,
           "name": "Cameron Puertas",
           "goals": 1,
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
         }
       ],
-      "liveFetchedAt": "2026-12-04T22:46:05.863Z"
+      "liveFetchedAt": "2026-12-05T20:52:06.711Z"
     }
   }
 }
