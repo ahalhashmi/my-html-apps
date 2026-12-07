@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:52:06.711Z",
+  "generated_at": "2026-12-07T21:02:35.659Z",
   "source": {
     "name": "UAE Pro League",
     "url": "https://www.uaepl.ae/en/fixtures"
@@ -26185,7 +26185,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://al-ain.platinumlist.net/event-tickets/110455/al-ain-fc-vs-hatta-fc",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26207,7 +26207,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://abu-dhabi.platinumlist.net/event-tickets/110482/baniyas-fc-vs-shabab-al-ahli-fc",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26229,7 +26229,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://dubai.platinumlist.net/event-tickets/110484/al-wasl-fc-vs-sharjah-fc",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26251,7 +26251,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://sharjah.platinumlist.net/event-tickets/110500/khorfakkan-fc-vs-ajman-fc?_gl=1*k0ld1w*_gcl_au*MjE3MTcyODguMTc5NjM5MzA4OQ..*_ga*MTM3MTAyODAxOC4xNzg4MTcxNjMw*_ga_MJ1Y407XEH*czE3OTY2NjcyNTMkbzUkZzEkdDE3OTY2Njc0MDAkajQwJGwwJGgyNzM1NTM1MzgkZEYxVlo2VENCVE4tTWdyV2xfeEpMbTliazVuRGdiczhWZUE.*_ga_ELQY469HQT*czE3OTY2NjcyNTQkbzYkZzEkdDE3OTY2NjczODEkajckbDAkaDAkZFlnbXctTUdPd3BtOXZpNzdnbVdEcXZYZ2JaQ2txX1VIT1E.",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26273,7 +26273,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://sharjah.platinumlist.net/event-tickets/110501/kalba-fc-vs-al-wahda-fc",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26295,7 +26295,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://abu-dhabi.platinumlist.net/event-tickets/110504/al-dhafra-fc-vs-al-nasr-fc?_gl=1*1gvp0vv*_gcl_au*MjE3MTcyODguMTc5NjM5MzA4OQ..*_ga*MTM3MTAyODAxOC4xNzg4MTcxNjMw*_ga_MJ1Y407XEH*czE3OTY2NjcyNTMkbzUkZzEkdDE3OTY2NjczMDEkajEyJGwwJGgyNzM1NTM1MzgkZEYxVlo2VENCVE4tTWdyV2xfeEpMbTliazVuRGdiczhWZUE.*_ga_ELQY469HQT*czE3OTY2NjcyNTQkbzYkZzEkdDE3OTY2NjcyNzUkajM5JGwwJGgwJGRZZ213LU1HT3dwbTl2aTc3Z21XRHF2WGdiWkNrcV9VSE9R",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -26317,7 +26317,7 @@
           "away_score": "0",
           "home_scorers": [],
           "away_scorers": [],
-          "highlights_url": "",
+          "highlights_url": "https://dubai.platinumlist.net/event-tickets/110503/united-fc-vs-al-jazira-fc?_gl=1*18yxqts*_gcl_au*MjE3MTcyODguMTc5NjM5MzA4OQ..*_ga*MTM3MTAyODAxOC4xNzg4MTcxNjMw*_ga_MJ1Y407XEH*czE3OTY2NjcyNTMkbzUkZzEkdDE3OTY2NjczNTEkajI5JGwwJGgyNzM1NTM1MzgkZEYxVlo2VENCVE4tTWdyV2xfeEpMbTliazVuRGdiczhWZUE.*_ga_ELQY469HQT*czE3OTY2NjcyNTQkbzYkZzEkdDE3OTY2NjczMjkkajU5JGwwJGgwJGRZZ213LU1HT3dwbTl2aTc3Z21XRHF2WGdiWkNrcV9VSE9R",
           "finished": "FALSE",
           "time_elapsed": "notstarted",
           "type": "group",
@@ -28163,7 +28163,7 @@
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png"
         }
       ],
-      "liveFetchedAt": "2026-12-05T20:52:06.711Z"
+      "liveFetchedAt": "2026-12-07T21:02:35.659Z"
     }
   }
 }
