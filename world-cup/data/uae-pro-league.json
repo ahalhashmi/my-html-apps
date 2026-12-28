@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:19:41.354Z",
+  "generated_at": "2026-12-28T10:33:06.314Z",
   "source": {
     "name": "UAE Pro League",
     "url": "https://www.uaepl.ae/en/fixtures"
@@ -26545,14 +26545,14 @@
           "score_missing": false
         },
         {
-          "id": "22e17fbe-7604-11f1-b32b-0289588efdb9",
-          "official_detail_url": "https://www.uaepl.ae/en/fixtures/22e17fbe-7604-11f1-b32b-0289588efdb9",
-          "opta_id": "depsdrvhrew8plw8c6xbzzbx0",
+          "id": "22e17fb8-7604-11f1-b32b-0289588efdb9",
+          "official_detail_url": "https://www.uaepl.ae/en/fixtures/22e17fb8-7604-11f1-b32b-0289588efdb9",
+          "opta_id": "dedoq0ubygq2svtbf4ltj8c2c",
           "date_utc": "2027-01-02T12:55:00.000Z",
-          "home_team_id": "united",
-          "away_team_id": "al-ain",
-          "home_team_name_en": "United",
-          "away_team_name_en": "Al Ain",
+          "home_team_id": "al-dhafra",
+          "away_team_id": "ajman",
+          "home_team_name_en": "Al Dhafra",
+          "away_team_name_en": "Ajman",
           "home_score": "0",
           "away_score": "0",
           "home_scorers": [],
@@ -26567,14 +26567,14 @@
           "score_missing": true
         },
         {
-          "id": "22e17fb8-7604-11f1-b32b-0289588efdb9",
-          "official_detail_url": "https://www.uaepl.ae/en/fixtures/22e17fb8-7604-11f1-b32b-0289588efdb9",
-          "opta_id": "dedoq0ubygq2svtbf4ltj8c2c",
-          "date_utc": "2027-01-02T16:00:00.000Z",
-          "home_team_id": "al-dhafra",
-          "away_team_id": "ajman",
-          "home_team_name_en": "Al Dhafra",
-          "away_team_name_en": "Ajman",
+          "id": "22e17fbe-7604-11f1-b32b-0289588efdb9",
+          "official_detail_url": "https://www.uaepl.ae/en/fixtures/22e17fbe-7604-11f1-b32b-0289588efdb9",
+          "opta_id": "depsdrvhrew8plw8c6xbzzbx0",
+          "date_utc": "2027-01-02T12:55:00.000Z",
+          "home_team_id": "united",
+          "away_team_id": "al-ain",
+          "home_team_name_en": "United",
+          "away_team_name_en": "Al Ain",
           "home_score": "0",
           "away_score": "0",
           "home_scorers": [],
@@ -28287,7 +28287,7 @@
           "flag": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png"
         }
       ],
-      "liveFetchedAt": "2026-12-26T15:19:41.354Z"
+      "liveFetchedAt": "2026-12-28T10:33:06.314Z"
     }
   }
 }
